@@ -1,0 +1,47 @@
+SDK run (echo provider, demo mode):
+{
+  "mode": "openminion",
+  "session_id": "issue-triage-demo",
+  "text": "openminion: Title: App crashes on login\n\nBody: exception regression blocked"
+}
+
+Offline fallback demo:
+## App crashes on login after update
+{
+  "mode": "local fallback (no model provider configured)",
+  "category": "bug",
+  "severity": "critical",
+  "labels": [
+    "type:bug",
+    "priority:critical",
+    "needs-attention"
+  ],
+  "first_reply": "Thanks for the report. We classified this as bug / critical and labeled it type:bug, priority:critical, needs-attention. A maintainer will follow up."
+}
+
+## Typo in README install section
+{
+  "mode": "local fallback (no model provider configured)",
+  "category": "docs",
+  "severity": "medium",
+  "labels": [
+    "type:docs",
+    "priority:medium"
+  ],
+  "first_reply": "Thanks for the report. We classified this as docs / medium and labeled it type:docs, priority:medium. A maintainer will follow up."
+}
+
+## Possible XSS in profile name field
+{
+  "mode": "local fallback (no model provider configured)",
+  "category": "security",
+  "severity": "critical",
+  "labels": [
+    "type:security",
+    "priority:critical",
+    "needs-attention",
+    "security-review"
+  ],
+  "first_reply": "Thanks for the report. We classified this as security / critical and labeled it type:security, priority:critical, needs-attention, security-review. A maintainer will follow up."
+}
+
